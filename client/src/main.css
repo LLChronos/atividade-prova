@@ -1,0 +1,27 @@
+.root { min-height:100vh; display:flex; align-items:center; justify-content:center; background: linear-gradient(180deg,#f5f7fb,#eef3fb); }
+body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; }
+.container { width:100%; max-width:720px; padding:24px; }
+.card { background: #ffffff; border-radius:12px; box-shadow: 0 6px 20px rgba(20,30,60,0.08); padding:28px; }
+.header { display:flex; align-items:center; justify-content:space-between; margin-bottom:12px }
+.header h1 { font-size:20px; margin:0; color:#0f1724 }
+.tabs { display:flex; gap:8px }
+.tabs button { background:transparent; border:1px solid transparent; padding:8px 12px; border-radius:8px; cursor:pointer; font-weight:600; color:#475569 }
+.tabs button:hover { background:#f1f5f9 }
+.tabs button.active { background:linear-gradient(90deg,#4f46e5,#06b6d4); color:white; box-shadow:0 6px 18px rgba(99,102,241,0.18) }
+.panel { margin-top:12px }
+.form { display:flex; flex-direction:column; gap:12px; margin-top:6px }
+.form label { font-size:13px; color:#334155 }
+.form input { padding:12px 14px; font-size:14px; border:1px solid #e2e8f0; border-radius:10px; outline:none; transition:box-shadow .12s, border-color .12s }
+.form input:focus { border-color:#6366f1; box-shadow:0 8px 20px rgba(99,102,241,0.08) }
+.form button { padding:10px 14px; border-radius:10px; border:none; cursor:pointer; font-weight:700; color:white; background:linear-gradient(90deg,#6366f1,#06b6d4); box-shadow:0 10px 30px rgba(99,102,241,0.12) }
+.note { font-size:13px; color:#64748b }
+.error { color:#ef4444; font-size:13px; margin:0 }
+.success { color:#059669; font-size:14px }
+.message { padding:10px 12px; border-radius:10px; font-weight:600 }
+.message.error { background: rgba(239,68,68,0.08); color:#ef4444 }
+.message.success { background: rgba(5,150,105,0.08); color:#059669 }
+
+@media (max-width:640px){
+	.container { padding:16px }
+	.card { padding:18px }
+}

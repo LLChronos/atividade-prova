@@ -1,0 +1,12 @@
+node_modules/
+/backend/node_modules/
+/client/node_modules/
+.env
+*.log
+users.db
+/*.db
+dist/
+build/
+coverage/
+npm-debug.log*
+.DS_Store
